@@ -1,0 +1,31 @@
+{
+  "name": "micro-frontend-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "version": "changeset version",
+    "release": "turbo run build test && changeset publish",
+    "dev:all": "node scripts/dev.js",
+    "dev:host": "turbo run dev --filter=@micro-frontend/host",
+    "dev:react": "turbo run dev --filter=@micro-frontend/react-app",
+    "dev:vue": "turbo run dev --filter=@micro-frontend/vue-app",
+    "build:host": "turbo run build --filter=@micro-frontend/host",
+    "build:react": "turbo run build --filter=@micro-frontend/react-app",
+    "build:vue": "turbo run build --filter=@micro-frontend/vue-app"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.6",
+    "turbo": "^1.13.4"
+  },
+  "workspaces": [
+    "host",
+    "react-app",
+    "vue-app"
+  ]
+}
