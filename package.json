@@ -25,7 +25,6 @@
   },
   "workspaces": [
     "host",
-    "react-app",
-    "vue-app"
+    "packages/*"
   ]
 }

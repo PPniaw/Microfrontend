@@ -3,11 +3,13 @@
 ## Development Workflow
 
 ### 1. Setup
+
 ```bash
 npm run setup  # or node scripts/setup.js
 ```
 
 ### 2. Development
+
 ```bash
 # Start all applications
 npm run dev:all
@@ -73,16 +75,19 @@ git commit -m "chore: release"
 ## Team Guidelines
 
 ### For Host App Team
+
 - Manage the container application
 - Configure Module Federation remotes
 - Handle routing and shared dependencies
 
 ### For React App Team
+
 - Develop React-based micro frontend
 - Expose components via Module Federation
 - Maintain independent deployment capability
 
 ### For Vue App Team
+
 - Develop Vue-based micro frontend
 - Expose components via Module Federation
 - Maintain independent deployment capability
@@ -98,12 +103,15 @@ git commit -m "chore: release"
 ## Troubleshooting
 
 ### Port Conflicts
+
 If you get port conflicts, check these default ports:
+
 - Host: 3000
 - React App: 3001
 - Vue App: 3002
 
 ### Build Issues
+
 ```bash
 # Clean all builds
 npm run clean
@@ -113,6 +121,7 @@ npm run build
 ```
 
 ### Dependency Issues
+
 ```bash
 # Clean node_modules and reinstall
 rm -rf node_modules */node_modules
